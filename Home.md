@@ -9,4 +9,5 @@ I decided to make this Python module to get a better understanding of the protoc
 ### Further Reading:
 
 #### [API Documentation](https://github.com/dwilliamsuk/pyosmoctrl/wiki/API-Documentation)
+#### [Control Interface Ports](https://github.com/dwilliamsuk/pyosmoctrl/wiki/Control-Interface-Ports)
 #### [Example Usage](https://github.com/dwilliamsuk/pyosmoctrl/wiki/Example-Usage)
