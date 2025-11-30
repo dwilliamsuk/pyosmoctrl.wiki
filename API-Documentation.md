@@ -1,5 +1,6 @@
 # Control Interface
-### _**class**_ `osmoctrl.CtrlInterface(server: str, port: int, timeout=10)`
+> _**class**_
+### `osmoctrl.CtrlInterface(server: str, port: int, timeout=10)`
 This class represents the Osmocom Control Interface connection, and is used to `GET` and `SET` vars.
 
 **Parameters:**
@@ -18,6 +19,7 @@ ctrl = CtrlInterface('127.0.0.1', 4729)
 
 ***
 
+> _**method**_
 #### `get(var: str, parse_val = PARSE_VAL_DEFAULT)`
 Get a variable via the Osmocom Control Interface.
 
@@ -34,6 +36,7 @@ ctrl.get('subscriber.by-id-1.info-all')
 
 ***
 
+> _**method**_
 #### `set(var: str, val: str, parse_val = PARSE_VAL_DEFAULT)`
 Set a variable via the Osmocom Control Interface.
 
@@ -52,5 +55,6 @@ ctrl.set('subscriber.by-id-1.msisdn', '123')
 ***
 
 ## Exceptions
-### _**exception**_ `osmoctrl.CtrlError(Exception)`
+> _**exception**_
+### `osmoctrl.CtrlError(Exception)`
 Raised when the control interface returns an error.
