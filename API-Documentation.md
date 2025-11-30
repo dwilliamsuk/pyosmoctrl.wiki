@@ -26,6 +26,9 @@ Get a variable via the Osmocom Control Interface.
 **Parameters:**
 * **var** (`str`) - The variable to retrieve.
 * **parse_val** (`bool` | `True`) - Should the returned value be parsed? Defaults to `True`.
+> Note: When `parse_val` is `True`, `pyosmoctrl` attempts to parse the response value from the CTRL interface into a dict.
+> 
+> Given the non-standard responses returned by the CTRL interface, this may sometimes fail. This option is provided so that the raw unparsed string response can be returned, if required.
 
 **Usage Example:**
 ```python
@@ -44,6 +47,9 @@ Set a variable via the Osmocom Control Interface.
 * **var** (`str`) - The variable to set.
 * **val** (`str`) - The new value of the variable.
 * **parse_val** (`bool` | `True`) - Should the returned value be parsed? Defaults to `True`.
+> Note: When `parse_val` is `True`, `pyosmoctrl` attempts to parse the response value from the CTRL interface into a dict.
+> 
+> Given the non-standard responses returned by the CTRL interface, this may sometimes fail. This option is provided so that the raw unparsed string response can be returned, if required.
 
 **Usage Example:**
 ```python
